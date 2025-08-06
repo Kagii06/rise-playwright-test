@@ -1,0 +1,37 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore environment
+.venv/
+venv/
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+
+# Ignore test reports or log files
+*.log
+*.coverage
+coverage.xml
+htmlcov/
+
+# Ignore Playwright files
+playwright-report/
+test-results/
+example.png
+package.json
+*/__init__.py
+
+
+allure-results/
+.env
+allure-report/
+virtual_environment_installation_guide
+/pages/shared_components/__init__.py
+/pages/__init__.py
+/tests/events/__init__.py
+/tests/tickets/__init__.py
+/base/__init__.py
+/.idea

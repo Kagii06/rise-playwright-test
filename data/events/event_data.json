@@ -1,0 +1,11 @@
+{
+  "title_base": "Event",
+  "description": "Test",
+  "location": "Da Nang",
+  "start_time": "2:00 AM",
+  "end_time": "4:00 AM",
+  "client_name": "John",
+  "repeat_every": "3",
+  "color_list": ["#d43480", "#ad159e", "#37b4e1"],
+  "file_path": "data/images/img3.jpg"
+}
